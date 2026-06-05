@@ -1,4 +1,4 @@
-FROM ubuntu:16.04
+FROM ubuntu:26.04
 
 MAINTAINER Scott Coulton "https://github.com/scotty-c/docker-openvpn"
 
